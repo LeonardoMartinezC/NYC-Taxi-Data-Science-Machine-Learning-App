@@ -68,8 +68,8 @@ Sigue estos pasos para clonar el repositorio y ejecutar la aplicación en tu com
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/tu-usuario/ProyectoCD.git
-cd ProyectoCD
+git clone https://github.com/LeonardoMartinezC/NYC-Taxi-Data-Science-Machine-Learning-App.git
+cd NYC-Taxi-Data-Science-Machine-Learning-App
 ```
 
 ### 2. Crear y activar un entorno virtual (Recomendado)
@@ -106,7 +106,7 @@ streamlit run app.py
 
 ## 🤖 El Modelo de Machine Learning
 
-El predictor del proyecto utiliza un algoritmo de regresión de **Bosques Aleatorios (Random Forest Regressor)**. 
+El predictor del proyecto utiliza un algoritmo de regresión de **Bosques Aleatorios (Random Forest Regressor)**.
 
 ### Métricas de Evaluación
 Evaluado sobre el conjunto de pruebas del dataset generado, el modelo obtiene el siguiente desempeño:
@@ -133,4 +133,5 @@ El análisis de importancia muestra que los factores principales que determinan 
 ---
 
 ## 📜 Licencia
-Este proyecto es de código abierto y está bajo la licencia MIT. ¡Siéntete libre de adaptarlo para tus propios proyectos o portafolio!
+
+Este proyecto se distribuye bajo la licencia MIT. Consulta [LICENSE](LICENSE) para conocer los términos.
